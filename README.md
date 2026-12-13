@@ -55,4 +55,4 @@ Malayalam (native) · English · Urdu · Arabic
 
 ## 📁 Sample work
 
-🛠️ Coming soon: Zoho Books templates and walkthroughs built on dummy data.
+[Browse the samples](samples/): donation receipt, cash reconciliation, Income & Expenditure and programme budget, all on dummy data.

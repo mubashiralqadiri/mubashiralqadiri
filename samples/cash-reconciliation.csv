@@ -1,0 +1,4 @@
+Date,Reference,Description,Ledger In,Ledger Out,Zoho In,Zoho Out,Difference,Status
+2026-01-02,DEMO-001,Sample donation,5000,0,5000,0,"=(D2-E2)-(F2-G2)","=IF(H2=0,""Matched"",""Check"")"
+2026-01-05,DEMO-002,Stationery,0,850,0,850,"=(D3-E3)-(F3-G3)","=IF(H3=0,""Matched"",""Check"")"
+2026-01-09,DEMO-003,Travel,0,1200,0,1020,"=(D4-E4)-(F4-G4)","=IF(H4=0,""Matched"",""Check"")"

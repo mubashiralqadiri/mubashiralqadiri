@@ -1,0 +1,13 @@
+Head,Amount (INR)
+INCOME,
+General donations,250000
+Programme donations,180000
+Other income,5000
+Total income,=SUM(B3:B5)
+EXPENDITURE,
+Programme expenses,260000
+Salaries,90000
+Office rent,36000
+Utilities and office,14000
+Total expenditure,=SUM(B8:B11)
+Surplus / (Deficit),=B6-B12

@@ -1,0 +1,6 @@
+Head,Budget,Actual,Variance,Used %
+Venue,40000,38000,=B2-C2,=C2/B2
+Food,60000,66500,=B3-C3,=C3/B3
+Printing,15000,12800,=B4-C4,=C4/B4
+Travel,20000,21000,=B5-C5,=C5/B5
+Total,=SUM(B2:B5),=SUM(C2:C5),=B6-C6,=C6/B6
